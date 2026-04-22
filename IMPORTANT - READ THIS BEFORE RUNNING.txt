@@ -1,0 +1,119 @@
+Middle Mouse for AoH 2 DE
+Touchpad / Non-Mouse Helper Tool for Age of History 2: Definitive Edition
+
+──────────────────────────────────────────────────
+
+What is this?
+
+──────────────────────────────────────────────────
+
+This tool helps players who do not have a mouse
+or who prefer using a touchpad by adding keyboard
+shortcuts for important in-game actions.
+
+It is designed for Age of History 2: Definitive Edition.
+
+──────────────────────────────────────────────────
+
+Problem it solves
+
+──────────────────────────────────────────────────
+
+Some game actions normally require the middle mouse button, such as:
+
+* Selecting multiple armies
+* Selecting multiple provinces
+* Confirming movement in peace deals
+* Dragging or multi-selecting units
+
+This tool replaces those actions with keyboard shortcuts.
+
+──────────────────────────────────────────────────
+
+Controls
+
+──────────────────────────────────────────────────
+
+ALT + Z = Middle Mouse Button (Hold Action)
+
+Hold ALT + Z, then use your touchpad to hover
+and select multiple armies, provinces, etc.
+
+Release the keys when finished.
+
+──────────────────────────────────────────────────
+
+ALT + X = Right Click (Hold Action)
+
+Used for actions that normally require a right mouse click.
+
+Example:
+
+When moving multiple armies, the game asks you to
+confirm the destination. This normally requires a
+right-click.
+
+Use ALT + X instead.
+
+──────────────────────────────────────────────────
+
+How to use
+
+──────────────────────────────────────────────────
+
+1. Run Middle_mouse_for_AoH_2_DE.exe
+
+(After restarting Windows, you will need to run it again manually unless you use the Recommended Startup Setup below.)──────+
+                                                                                                                            |
+2. Launch Age of History 2: Definitive Edition normally                                                                     |
+                                                                                                                            |
+The tool runs silently in the background.                                                                                   |
+                                                                                                                            |
+* No visible window                                                                                                         |
+* No terminal                                                                                                               |
+* No game file modifications                                                                                                |
+                                                                                                                            |
+──────────────────────────────────────────────────                                                                          |
+                                                                                                                            |
+Recommended Startup Setup ◀─────────────────────────────────────────────────────────────────────────────────────────────────+                                                                                                   |
+
+──────────────────────────────────────────────────
+
+If you want the tool to start automatically every
+time Windows starts (recommended), use the included
+Startup shortcut.
+
+How to enable:
+
+1. Press WIN + R
+2. Type: shell:startup
+3. Press Enter
+4. Copy the included shortcut into that folder
+
+That’s it.
+
+After restarting or signing in, the tool will launch automatically, so you will not need to run it again manually.
+
+──────────────────────────────────────────────────
+
+Notes
+
+──────────────────────────────────────────────────
+
+* This tool does NOT modify game files
+* This tool does NOT interrupt any other apps
+* This tool does NOT launch the game
+* This tool runs locally on your PC
+* No data is collected
+* You can close it anytime from Task Manager
+
+──────────────────────────────────────────────────
+
+Enjoy
+
+──────────────────────────────────────────────────
+
+Now go crazy 😎
+
+Made by AdventureYT
+© 2026 AdventureYT
