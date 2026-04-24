@@ -63,36 +63,38 @@ How to use
 
 1. Run Middle_mouse_for_AoH_2_DE.exe
 
-(After restarting Windows, you will need to run it again manually unless you use the Recommended Startup Setup below.)──────+
-                                                                                                                            |
-2. Launch Age of History 2: Definitive Edition normally                                                                     |
-                                                                                                                            |
-The tool runs silently in the background.                                                                                   |
-                                                                                                                            |
-* No visible window                                                                                                         |
-* No terminal                                                                                                               |
-* No game file modifications                                                                                                |
-                                                                                                                            |
-──────────────────────────────────────────────────                                                                          |
-                                                                                                                            |
-Recommended Startup Setup ◀─────────────────────────────────────────────────────────────────────────────────────────────────+                                                                                                   |
-
-──────────────────────────────────────────────────
+(After restarting Windows, you will need to run it again manually unless you enable automatic startup below.)
+                                                                                                                            
+2. Launch Age of History 2: Definitive Edition normally                                                                     
+                                                                                                                            
+The tool runs silently in the background.                                                                                   
+                                                                                                                            
+* No visible window                                                                                                         
+* No terminal                                                                                                               
+* No game file modifications                                                                                                
+                                                                                                                            
+──────────────────────────────────────────────────                                                                          
+                                                                                                                            
+Recommended Startup Setup
 
 If you want the tool to start automatically every
 time Windows starts (recommended), use the included
-Startup shortcut.
+startup files.
 
 How to enable:
 
-1. Press WIN + R
-2. Type: shell:startup
-3. Press Enter
-4. Copy the included shortcut into that folder
+1. Run Add_to_Startup.bat
+2. Confirm if prompted
 
 That’s it.
 
-After restarting or signing in, the tool will launch automatically, so you will not need to run it again manually.
+The tool will now launch automatically when you
+sign in to Windows, so you will not need to run it
+again manually after restarting or shutting down.
+
+To disable automatic startup later:
+
+Run Remove_from_Startup.bat
 
 ──────────────────────────────────────────────────
 
