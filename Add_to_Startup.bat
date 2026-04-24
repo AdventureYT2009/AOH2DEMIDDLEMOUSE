@@ -1,6 +1,6 @@
 @echo off
 set "startup=%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup"
-set "target=%~dp0Middle_mouse_for_AoH2_DE.exe"
+set "target=%~dp0Middle_mouse_for_AoH_2_DE.exe"
 set "shortcut=%startup%\Middle_mouse_for_AoH2_DE.exe.lnk"
 
 powershell -NoProfile -ExecutionPolicy Bypass ^
